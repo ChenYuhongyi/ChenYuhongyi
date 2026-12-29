@@ -1,4 +1,4 @@
-<img src="./banner.gif" alt="Chen Yuhongyi. Robot learning and control. Pixel art of a robot dog standing in earth fire and wind." width="100%">
+<img src="./banner.svg" alt="Chen Yuhongyi. Robot learning and motion control." width="100%">
 
 Hi, I'm Chen Yuhongyi (陈余泓一), a master's student in Mechanical Engineering at Nanyang Technological University, Singapore. I train reinforcement learning policies for legged robots and work on moving them from simulation to real hardware.
 
